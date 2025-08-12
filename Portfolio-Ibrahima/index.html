@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Ibrahima Sory Sylla</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-content">
+            <div class="header-logo">
+                <img src="MEDIA/BACK.jpeg" alt="Logo" />
+                <span>Ibrahima Sory Sylla</span>
+            </div>
+            <nav class="main-nav">
+                <a href="#about" class="nav-link">À propos</a>
+                <a href="#projects" class="nav-link">Projets</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+    <main class="portfolio-container">
+        <section class="profile-section">
+            <div class="profile-info">
+                <h1>Portfolio</h1>
+                <h2>Ibrahima Sory Sylla</h2>
+                <p class="specialite">Graphic Design</p>
+            </div>
+        </section>
+
+        <section class="about-software-section" id="about">
+            <div class="about-box about-flex">
+                <div class="about-img-round">
+                    <img src="MEDIA/BACK.jpeg" alt="Photo à propos de moi">
+                </div>
+                <div class="about-text">
+                    <h3>A propos de moi</h3>
+                    <p>
+                        Je m'appelle <strong>Ibrahima Sory Sylla</strong>, passionné(e) par le design graphique depuis plusieurs années. J'aime apprendre et explorer de nouvelles choses dans ce domaine. Bien que je sois encore en apprentissage, je suis motivé(e) à améliorer mes compétences chaque jour.
+                    </p>
+                    <div class="software-box-inline">
+                        <h3>Réseaux sociaux</h3>
+                        <div class="software-icons">
+                            <a href="https://instagram.com/" target="_blank" title="Instagram">
+                                <img src="MEDIA/instagram-logo-instagram-icon-transparent-free-png.webp" alt="Instagram">
+                            </a>
+                            <a href="https://facebook.com/" target="_blank" title="Facebook">
+                                <img src="MEDIA/facebook-logo-facebook-icon-transparent-free-png.webp" alt="Facebook">
+                            </a>
+                            <a href="https://tiktok.com/" target="_blank" title="TikTok">
+                                <img src="MEDIA/tiktok-logo-tiktok-logo-transparent-tiktok-icon-transparent-free-free-png.webp" alt="TikTok">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects-section" id="projects">
+            <div class="projects-header">
+                <h3>Mes projets</h3>
+                <p class="projects-desc">
+                    Découvrez quelques-unes de mes réalisations graphiques récentes. Cliquez sur les flèches pour parcourir la galerie.
+                </p>
+            </div>
+            <div class="carousel-container">
+                <div class="carousel-track">
+                    <div class="carousel-item">
+                        <img src="MEDIA/MAARIF.JPG" alt="Team Maarif">
+                    </div>
+                     <div class="carousel-item">
+                        <img src="MEDIA/AFFICHE.jpeg" alt="Affiche">
+                    </div>
+                     <div class="carousel-item">
+                        <img src="MEDIA/CHEVEUX DE RÊVR.png" alt="Cheveux de Rêve">
+                    </div>
+                     <div class="carousel-item">
+                        <img src="MEDIA/CLASSICO.JPG" alt="CLASSICO">
+                    </div>
+                     <div class="carousel-item">
+                        <img src="MEDIA/11 - 0 - 2.png" alt="Ibrahima Béa Diallo">
+                    </div>
+                     <div class="carousel-item">
+                        <img src="MEDIA/RODRYGO.JPG" alt="Rodrygo">
+                    </div>
+                     <div class="carousel-item">
+                        <img src="MEDIA/MAILLOT.JPG" alt="Vente de maillot">
+                    </div>
+                     <div class="carousel-item">
+                        <img src="MEDIA/BVB.JPG" alt="Serhou Guirassy BVB">
+                    </div>
+                     <div class="carousel-item">
+                        <img src="MEDIA/STUTTGART.JPG" alt="Guirassy Stuttgart">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="MEDIA/Screenshot_21-8-2024_233020_www.instagram.com.jpeg" alt="Match day Syli">
+                    </div>
+                     <div class="carousel-item">
+                        <img src="MEDIA/IMG_0961.JPG" alt="Match day IB">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="MEDIA/SYLI.webp" alt="Syli">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="MEDIA/Screenshot_21-8-2024_233144_www.instagram.com.jpeg" alt="Match day Syli">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="MEDIA/Screenshot_21-8-2024_233116_www.instagram.com.jpeg" alt="Affiche Guirassy">
+                    </div>
+                    
+                   
+                </div>
+                <div class="carousel-nav">
+                    <button class="carousel-btn prev" aria-label="Projet précédent">&#10094;</button>
+                    <button class="carousel-btn next" aria-label="Projet suivant">&#10095;</button>
+                </div>
+                <div class="carousel-dots"></div>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contact">
+            <div class="contact-header">
+                <h3>Contactez-moi</h3>
+                <p>N'hésitez pas à me laisser un message, je vous répondrai rapidement !</p>
+            </div>
+            <form class="contact-form" action="mailto:syllasory2006@gmail.com" method="POST" enctype="text/plain">
+                <div class="form-group">
+                    <label for="name">Nom</label>
+                    <input type="text" id="name" name="Nom" required placeholder="Votre nom">
+                </div>
+                <div class="form-group">
+                    <label for="email">Adresse Email</label>
+                    <input type="email" id="email" name="Email" required placeholder="Votre email">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="Message" rows="5" required placeholder="Votre message"></textarea>
+                </div>
+                <button type="submit" class="contact-btn">Envoyer</button>
+            </form>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="MEDIA/BACK.jpeg" alt="Logo" />
+                <span>Ibrahima Sory Sylla</span>
+            </div>
+            <div class="footer-links">
+                <a href="#about">À propos</a>
+                <a href="#projects">Projets</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-social">
+                <a href="https://instagram.com/" target="_blank" title="Instagram">
+                    <img src="MEDIA/instagram-logo-instagram-icon-transparent-free-png.webp" alt="Instagram" />
+                </a>
+                <a href="https://facebook.com/" target="_blank" title="Facebook">
+                    <img src="MEDIA/facebook-logo-facebook-icon-transparent-free-png.webp" alt="Facebook" />
+                </a>
+                <a href="https://tiktok.com/" target="_blank" title="TikTok">
+                    <img src="MEDIA/tiktok-logo-tiktok-logo-transparent-tiktok-icon-transparent-free-free-png.webp" alt="TikTok" />
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 Ibrahima Sory Sylla. Tous droits réservés.
+        </div>
+    </footer>
+    <script>
+    // Carousel functionality
+    document.addEventListener('DOMContentLoaded', function () {
+        const track = document.querySelector('.carousel-track');
+        const items = Array.from(document.querySelectorAll('.carousel-item'));
+        const prevBtn = document.querySelector('.carousel-btn.prev');
+        const nextBtn = document.querySelector('.carousel-btn.next');
+        const dotsContainer = document.querySelector('.carousel-dots');
+        let currentIndex = 0;
+
+        // Create dots
+        items.forEach((_, idx) => {
+            const dot = document.createElement('button');
+            dot.classList.add('carousel-dot');
+            if(idx === 0) dot.classList.add('active');
+            dot.addEventListener('click', () => goToSlide(idx));
+            dotsContainer.appendChild(dot);
+        });
+        const dots = Array.from(document.querySelectorAll('.carousel-dot'));
+
+        function updateCarousel() {
+            track.style.transform = `translateX(-${currentIndex * 100}%)`;
+            dots.forEach(dot => dot.classList.remove('active'));
+            dots[currentIndex].classList.add('active');
+        }
+
+        function goToSlide(idx) {
+            currentIndex = idx;
+            updateCarousel();
+        }
+
+        prevBtn.addEventListener('click', () => {
+            currentIndex = (currentIndex - 1 + items.length) % items.length;
+            updateCarousel();
+        });
+
+        nextBtn.addEventListener('click', () => {
+            currentIndex = (currentIndex + 1) % items.length;
+            updateCarousel();
+        });
+
+        // Swipe support for mobile
+        let startX = 0;
+        track.addEventListener('touchstart', e => startX = e.touches[0].clientX);
+        track.addEventListener('touchend', e => {
+            let endX = e.changedTouches[0].clientX;
+            if(endX - startX > 50) prevBtn.click();
+            else if(startX - endX > 50) nextBtn.click();
+        });
+    });
+
+    // Smooth scroll for nav links
+    document.addEventListener('DOMContentLoaded', function () {
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    e.preventDefault();
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    });
+    </script>
+</body>
+</html>
